@@ -1,4 +1,4 @@
-https://enchanting-concha-a1985a.netlify.app/
+https://student-form-reg.netlify.app/
 
  My Student Registration Form
 
